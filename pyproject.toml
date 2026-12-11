@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketlens"
+version = "0.1.0"
+description = "A stock outlook app for beginners."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["python-dotenv==1.1.0"]
+
+[project.optional-dependencies]
+forecast = ["pandas==2.3.3", "scikit-learn==1.7.2"]
+dashboard = ["streamlit==1.51.0"]
+
+[project.scripts]
+marketlens = "marketlens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"marketlens.storage" = ["schema.sql"]

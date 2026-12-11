@@ -1,0 +1,12 @@
+[universe]
+# Provisional development list. Review it before the first backtest.
+symbols = ["AAPL", "AMD", "AMZN", "COST", "DIS", "GOOGL", "JPM", "KO", "META", "MSFT", "NVDA", "WMT"]
+
+[forecast]
+horizon_sessions = 5
+return_threshold = 0.01
+
+[paths]
+database = "data/marketlens.sqlite3"
+daily_prices_csv = "data/daily_prices.csv"
+reports = "reports"

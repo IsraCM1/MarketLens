@@ -1,0 +1,6 @@
+-- Add SQLite table definitions and indexes here as the corresponding jobs ship.
+-- Data foundation: companies, exchange sessions, daily prices, and corporate actions.
+-- Forecasting: forecasts with cutoffs, target sessions, model versions, and probabilities.
+-- Scoring: observed returns and outcomes tied to their original forecasts.
+-- Sources: timestamped articles, filings, earnings, and extracted company events.
+-- Overnight: quotes with session, provider timestamp, and delay information.
